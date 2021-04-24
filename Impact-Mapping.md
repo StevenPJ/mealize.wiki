@@ -3,4 +3,4 @@
 # Useful resources
 * [Original diagram on Whimsical](https://whimsical.com/impact-map-WKK6CYNLwugLf3pv2VC4BP@2Ux7TurymN4WPK6aWjW2)
 * [Generating User Stories using Impact Mapping](https://www.youtube.com/watch?v=j6bN_yMeZzc&ab_channel=PlayScrum)
-* [Impact Mapping](https://www.impactmapping.org/)
+* [impactmapping.org](https://www.impactmapping.org/)
