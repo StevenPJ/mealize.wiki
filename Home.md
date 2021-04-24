@@ -1,3 +1,3 @@
 Welcome to the mealize wiki!
 
-* [Impact Mapping](Impact Mapping)
+* [Impact Mapping](https://github.com/StevenPJ/mealize/wiki/Impact-Mapping)
